@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Editkaro.in portfolio website for video editing and social media marketing services." />
+  <title>Editkaro.in | Viral Video Editing Agency</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="loading-screen" id="loadingScreen" aria-hidden="true">
+    <div class="loader-content">
+      <p class="loader-logo">Editkaro.in</p>
+      <div class="loader-bar"><span></span></div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+  <div class="custom-cursor" id="customCursor" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <nav class="navbar" id="navbar" aria-label="Main navigation">
+      <a href="#home" class="logo">Editkaro.in</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-controls="navMenu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <ul class="nav-links">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#services" class="nav-link">Services</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <a href="#contact" class="btn btn-primary ripple-btn">Get Started</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home" aria-label="Hero section">
+      <div class="hero-bg" id="heroParallax"></div>
+      <div class="animated-overlay"></div>
+      <div class="floating-shapes" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div class="particles" id="particles" aria-hidden="true"></div>
+
+      <div class="container hero-content reveal" data-reveal="fade-up">
+        <p class="hero-kicker">Creative Digital Media Studio</p>
+        <h1>We Turn Ideas Into Viral Videos.</h1>
+        <p class="hero-subtitle">
+          Professional Video Editing &amp; Social Media Marketing Agency helping brands create engaging content.
+        </p>
+        <p class="typed-line">Built for: <span id="typedText" aria-live="polite"></span></p>
+        <div class="hero-actions">
+          <a href="#portfolio" class="btn btn-primary ripple-btn">View Portfolio</a>
+          <a href="#contact" class="btn btn-secondary ripple-btn">Contact Us</a>
+        </div>
+      </div>
+
+      <a href="#portfolio" class="scroll-indicator" aria-label="Scroll down">
+        <span>Scroll</span>
+        <i></i>
+      </a>
+    </section>
+
+    <section class="portfolio section" id="portfolio" aria-label="Portfolio section">
+      <div class="container">
+        <div class="section-heading reveal" data-reveal="slide-left">
+          <p class="section-tag">Our Works</p>
+          <h2>Editing Portfolio</h2>
+          <p>Explore category-based creative edits crafted for performance and storytelling.</p>
+        </div>
+
+        <div class="filters reveal" data-reveal="fade-up" role="toolbar" aria-label="Portfolio categories">
+          <button class="filter-btn active ripple-btn" data-filter="All">All</button>
+          <button class="filter-btn ripple-btn" data-filter="Short Form Videos">Short Form Videos</button>
+          <button class="filter-btn ripple-btn" data-filter="Long Form Videos">Long Form Videos</button>
+          <button class="filter-btn ripple-btn" data-filter="Gaming">Gaming</button>
+          <button class="filter-btn ripple-btn" data-filter="Football Edits">Football Edits</button>
+          <button class="filter-btn ripple-btn" data-filter="eCommerce Ads">eCommerce Ads</button>
+          <button class="filter-btn ripple-btn" data-filter="Documentary">Documentary</button>
+          <button class="filter-btn ripple-btn" data-filter="Color Grading">Color Grading</button>
+          <button class="filter-btn ripple-btn" data-filter="Anime Edits">Anime Edits</button>
+          <button class="filter-btn ripple-btn" data-filter="Advertisements">Advertisements</button>
+        </div>
+
+        <div class="portfolio-grid" id="portfolioGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section class="about section" id="about" aria-label="About section">
+      <div class="container about-wrapper">
+        <div class="about-content reveal" data-reveal="slide-right">
+          <p class="section-tag">Who We Are</p>
+          <h2>About Editkaro</h2>
+          <p>
+            Editkaro specializes in Video Editing, Content Strategy, Brand Marketing, Social Media Growth,
+            and Creative Storytelling. We blend design, motion, and strategy to build compelling digital experiences
+            that audiences love to watch and share.
+          </p>
+        </div>
+
+        <div class="counter-grid reveal" data-reveal="zoom">
+          <article class="counter-card">
+            <h3><span class="counter" data-target="500">0</span>+</h3>
+            <p>Projects</p>
+          </article>
+          <article class="counter-card">
+            <h3><span class="counter" data-target="100">0</span>+</h3>
+            <p>Clients</p>
+          </article>
+          <article class="counter-card">
+            <h3><span class="counter" data-target="5">0</span>+</h3>
+            <p>Years Experience</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section" id="services" aria-label="Services section">
+      <div class="container">
+        <div class="section-heading reveal" data-reveal="slide-left">
+          <p class="section-tag">What We Do</p>
+          <h2>Our Services</h2>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">VE</span>
+            <h3>Video Editing</h3>
+            <p>High-retention edits designed to maximize viewer watch time and conversion.</p>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">MG</span>
+            <h3>Motion Graphics</h3>
+            <p>Dynamic titles, transitions, and visuals that elevate every story frame.</p>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">SM</span>
+            <h3>Social Media Marketing</h3>
+            <p>Data-backed campaign strategy for Instagram, YouTube, and short video platforms.</p>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">CS</span>
+            <h3>Content Strategy</h3>
+            <p>Content planning that aligns with your brand positioning and audience journey.</p>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">YM</span>
+            <h3>YouTube Management</h3>
+            <p>Channel optimization, thumbnail direction, and long-term growth systems.</p>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">IR</span>
+            <h3>Instagram Reels</h3>
+            <p>Short-format edits tailored for hooks, trends, and fast audience retention.</p>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">AE</span>
+            <h3>Ads Editing</h3>
+            <p>Performance-driven ad creatives for paid campaigns and product promotions.</p>
+          </article>
+          <article class="service-card reveal" data-reveal="fade-up">
+            <span class="service-icon">CG</span>
+            <h3>Color Grading</h3>
+            <p>Cinematic color pipelines for premium brand consistency and mood.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="why section" id="why" aria-label="Why choose us section">
+      <div class="container">
+        <div class="section-heading reveal" data-reveal="slide-right">
+          <p class="section-tag">Why Editkaro</p>
+          <h2>Why Choose Us</h2>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal" data-reveal="fade-up"><h3>Fast Delivery</h3><p>Streamlined pipelines deliver quality edits on tight deadlines.</p></article>
+          <article class="why-card reveal" data-reveal="fade-up"><h3>Creative Team</h3><p>Experienced editors and strategists focused on viral-ready storytelling.</p></article>
+          <article class="why-card reveal" data-reveal="fade-up"><h3>Affordable Pricing</h3><p>Flexible packages for startups, creators, and growing brands.</p></article>
+          <article class="why-card reveal" data-reveal="fade-up"><h3>Unlimited Revisions</h3><p>We iterate with you until the final output aligns with your vision.</p></article>
+          <article class="why-card reveal" data-reveal="fade-up"><h3>Professional Workflow</h3><p>Transparent process, milestone updates, and consistent communication.</p></article>
+          <article class="why-card reveal" data-reveal="fade-up"><h3>Client Satisfaction</h3><p>Long-term partnerships built on measurable business growth.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-label="Contact section">
+      <div class="container contact-grid">
+        <div class="contact-card reveal" data-reveal="slide-left">
+          <p class="section-tag">Start a Project</p>
+          <h2>Contact Editkaro</h2>
+          <form class="contact-form" aria-label="Contact form">
+            <div class="form-group">
+              <input type="text" id="name" name="name" required placeholder=" " />
+              <label for="name">Name</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" required placeholder=" " />
+              <label for="email">Email</label>
+            </div>
+            <div class="form-group">
+              <input type="tel" id="phone" name="phone" required placeholder=" " />
+              <label for="phone">Phone</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="projectType" name="projectType" required placeholder=" " />
+              <label for="projectType">Project Type</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="4" required placeholder=" "></textarea>
+              <label for="message">Message</label>
+            </div>
+            <button type="submit" class="btn btn-primary ripple-btn">Submit Inquiry</button>
+          </form>
+
+          <div class="social-links" aria-label="Social media links">
+            <a href="#" aria-label="Instagram">Instagram</a>
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="YouTube">YouTube</a>
+            <a href="mailto:hello@editkaro.in" aria-label="Email">Email</a>
+          </div>
+        </div>
+
+        <div class="map-card reveal" data-reveal="slide-right">
+          <iframe
+            title="Editkaro location"
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            src="https://www.google.com/maps?q=Mumbai%20India&output=embed">
+          </iframe>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer section">
+    <div class="container footer-grid">
+      <div>
+        <p class="logo">Editkaro.in</p>
+        <p>Professional video editing and social media marketing agency for modern brands.</p>
+      </div>
+
+      <div>
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h4>Services</h4>
+        <ul>
+          <li>Video Editing</li>
+          <li>Motion Graphics</li>
+          <li>Ads Editing</li>
+          <li>Color Grading</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="copyright">Copyright 2026 Editkaro.in. All rights reserved.</p>
+  </footer>
+
+  <button class="back-to-top ripple-btn" id="backToTop" aria-label="Back to top">Top</button>
+  <a href="#contact" class="floating-action ripple-btn" aria-label="Quick contact">Lets Talk</a>
+
+  <div class="video-modal" id="videoModal" role="dialog" aria-modal="true" aria-label="Video preview modal">
+    <div class="modal-content">
+      <button class="modal-close" id="modalClose" aria-label="Close video modal">X</button>
+      <div class="video-wrapper">
+        <video id="modalVideo" class="modal-video" controls playsinline></video>
+        <iframe id="modalFrame" title="Portfolio video" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+      </div>
+      <p id="modalTitle" class="modal-title"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
