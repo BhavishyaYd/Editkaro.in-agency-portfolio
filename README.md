@@ -163,15 +163,6 @@ Contributions, suggestions, and improvements are welcome.
 
 This project is intended for educational and portfolio purposes.
 
----
-
-## 👨‍💻 Author
-
-**Bhavishya Yadav**
-
-GitHub: https://github.com/<your-username>
-
-LinkedIn: https://linkedin.com/in/<your-linkedin>
 
 ---
 
